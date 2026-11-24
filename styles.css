@@ -100,6 +100,7 @@ img { max-width: 100%; }
   text-decoration: none;
 }
 .button.secondary { color: var(--ink); background: var(--surface-soft); border: 1px solid var(--line); box-shadow: none; }
+.lead-sub { margin-top: 14px; color: #fff; font-weight: 700; }
 .availability { margin: 12px 2px 0; color: var(--muted); font-size: .82rem; }
 .hero-visual { display: grid; place-items: center; }
 .phone {

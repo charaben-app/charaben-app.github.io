@@ -3,83 +3,84 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="CharaBen is a flashcard and quiz app where your favorite character reacts to every answer. Create a study partner from any image you love and prepare for certification exams by repetition. No account needed, and you can study offline.">
-  <meta property="og:title" content="Flashcards &amp; Quiz - CharaBen | Exam Prep With Your Character">
-  <meta property="og:description" content="A flashcard and quiz app where your favorite character reacts to every answer. Prepare for certification exams by repetition. No account needed, and you can study offline.">
+  <meta name="theme-color" content="#0c1120">
+  <title>Flashcards &amp; Quiz - CharaBen</title>
+  <meta name="description" content="Study for exams with your favorite character. Create flashcards and quizzes with 2 to 6 choices per question, then review the questions you missed.">
+  <meta property="og:title" content="Flashcards &amp; Quiz - CharaBen">
+  <meta property="og:description" content="Study for exams with your favorite character. Create flashcards and quizzes with 2 to 6 choices per question, then review the questions you missed.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://charaben-app.github.io/assets/en/v1017-en-01-reaction.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <title>Flashcards &amp; Quiz - CharaBen | Exam Prep With Your Character</title>
-  <link rel="icon" href="../assets/app-icon.png">
-  <link rel="stylesheet" href="../styles.css">
+  <meta property="og:image" content="https://charaben-app.github.io/characters/macy/macy-promo-preview.jpg">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../assets/app-icon.png?v=adjust-a">
+  <link rel="stylesheet" href="../renewal.css">
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="Main navigation">
-      <a class="brand" href="#top"><img src="../assets/app-icon.png" alt=""><span>CharaBen</span></a>
-      <div class="nav-links"><a href="#features">Features</a><a href="#looks">Display</a><a href="#screens">Screens</a><a href="#support">Support</a><div class="lang" aria-label="Language selector"><a href="../" lang="ja">JA</a><a href="./" aria-current="page">EN</a></div></div>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="../assets/app-icon.png?v=adjust-a" alt="" width="38" height="38">CharaBen</a>
+    <nav aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#support">Support</a>
+      <a href="#privacy">Privacy</a>
+      <a href="../" lang="ja" aria-label="日本語">JA</a>
     </nav>
   </header>
-  <main id="main">
-    <section class="hero shell" id="top">
-      <div class="hero-copy">
-        <p class="eyebrow">iPhone STUDY APP</p>
-        <h1>Your favorite character reacts to every answer</h1>
-        <p class="lead">A flashcard and quiz app where your favorite character reacts to every answer. Create a study partner from an image of your favorite character or oshi, and memorize what you need for certification exams and other tests by repeating it together.</p>
-        <p class="lead lead-sub">No account needed. Study offline.</p>
-        <div class="actions"><a class="button" href="https://apps.apple.com/app/id6791627723">Download on the App Store</a></div>
-        <p class="availability">Made for iPhone · Free to start · No account · Works offline</p>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="copy">
+        <p class="name">Flashcards &amp; Quiz - CharaBen</p>
+        <h1 id="headline">Study with your <span class="marked">favorite<svg viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M1 10Q145 -5 298 6Q302 9 296 10Q148 3 5 14Q-2 14 1 10Z"/></svg></span> character.</h1>
+        <p class="intro">Make your own flashcards and quizzes with 2 to 6 choices per question. Your character reacts to each answer with expressions and messages you choose.</p>
+        <a class="store" href="https://apps.apple.com/app/id6791627723">Download on the App Store
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg>
+        </a>
+        <p class="price">For iPhone · Free to download · No account needed</p>
       </div>
-      <div class="hero-visual"><div class="phone"><img src="../assets/en/v1017-en-01-reaction.jpg" alt="A CharaBen study screen where the character reacts to a correct answer with an expression and a line"></div></div>
+      <figure class="portrait" id="screens">
+        <img src="../assets/macy.png" width="680" height="680" alt="Macy, the official CharaBen character, winking">
+        <figcaption class="line">Here we go! Start!</figcaption>
+      </figure>
     </section>
-
-    <section class="features" id="features">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">FEATURES</p><h2>A favorite image becomes your study partner</h2></div>
-        <div class="feature-grid">
-          <article class="feature"><span>01</span><h3>Create your own character</h3><p>Pick an image, give it a name, and your study partner is ready. Reposition and zoom your image, with support for transparent images and animated GIFs. Choose a speaking style from line presets or write the lines yourself. Set what your characters call you once in Settings.</p></article>
-          <article class="feature"><span>02</span><h3>Memorize by repetition</h3><p>Retry multiple-choice questions and flashcards as many times as you need. Review the questions you missed deck by deck and shrink your weak spots as you go. Your character responds with expressions and lines whether you get it right or wrong.</p></article>
-          <article class="feature"><span>03</span><h3>Make it with AI, memorize it in CharaBen</h3><p>Paste the included prompts into a service such as ChatGPT to create questions for your exam topics and lines for your character all at once. Open the resulting JSON file straight in CharaBen from the Files app and more to import it. CharaBen never connects directly to an AI service.</p></article>
-        </div>
+    <section class="section split" id="features">
+      <h2>How CharaBen works</h2>
+      <ul class="features">
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5h14a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-9l-6 4v-4a5 5 0 0 1-4-5v-9a5 5 0 0 1 5-5Z"/><path d="M11 14l3.5 3.5L21 11"/></svg>
+          <div>
+            <h3>Create your own character</h3>
+            <p>Choose an image, give your character a name, and set different expressions and lines for correct and incorrect answers.</p>
+            <a class="macy" href="characters/macy/">Download Macy, the official CharaBen character</a>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="10" width="24" height="16" rx="3"/><path d="M8 6h16M10 16h12m-12 4h7"/></svg>
+          <div>
+            <h3>Build a deck</h3>
+            <p>Tap a flashcard to reveal the answer. Swipe right if you remembered it or left to practice again. Quiz questions can have 2 to 6 choices and more than one correct answer.</p>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6v7h7M5.5 12.5a11 11 0 1 1 1 9M16 10v6l4 3"/></svg>
+          <div>
+            <h3>Review missed questions</h3>
+            <p>Questions you miss are due for review in 10 minutes. Each consecutive correct answer extends the interval to 1 day, then 3 days, 7 days and finally 14 days.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="section split" id="support">
+      <h2>Support</h2>
+      <div>
+        <p>Email us with questions or to report a problem. For a bug report, please include your iPhone model, iOS version, the screen you were on and what happened.</p>
+        <a class="mail" href="mailto:charaben.support@gmail.com">charaben.support@gmail.com</a>
       </div>
     </section>
-
-    <section class="looks" id="looks">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">DISPLAY &amp; EFFECTS</p><h2>Make the screen and effects your own</h2><p>Color scheme, neon, display mode, background, and effects can all be mixed freely.</p></div>
-        <div class="look-grid">
-          <article class="look look-palette"><h3>Color scheme</h3><p>Choose Character color, which picks an accent from your character's image, or a fixed color scheme.</p></article>
-          <article class="look look-neon"><h3>Neon</h3><p>Turn it on to make combos and the screen edges glow with neon. Turn it off for a calmer screen.</p></article>
-          <article class="look look-mode"><h3>Display mode</h3><p>Follow your device setting, or keep it in light or dark mode.</p></article>
-          <article class="look look-background"><h3>Background</h3><p>Use the standard background or a favorite photo. You can reposition the photo and soften it so text stays easy to read.</p></article>
-        </div>
-        <article class="effects-card"><div><p class="eyebrow">EFFECTS</p><h3>Choose your correct-answer effect</h3></div><div class="effects-list"><p><strong>Hype</strong>Every correct answer brings combos and confetti that get flashier as your streak grows. Your character reacts with big, bouncy moves and jumps in from the side of the screen on long streaks.</p><p><strong>Chill</strong>A soft ripple spreads on each correct answer, and your character reacts calmly. Combos are hidden, and mistakes aren't highlighted in red.</p><p><strong>None</strong>No extra effects, just the regular study screen.</p></div></article>
-        <div class="more-features" aria-label="More features"><span>Review and difficult questions</span><span>Study history</span><span>Shareable result images</span><span>Folders, pinning, and archiving</span><span>Home Screen widgets (S, M, L)</span><span>Automatic backup to iCloud Drive</span><span>Backup export and restore</span><span>Japanese and English</span></div>
+    <section class="section split" id="privacy">
+      <div>
+        <h2>Privacy Policy</h2>
+        <p class="updated">Last updated: November 24, 2026 · This translation is provided for reference; the Japanese version is the original policy.</p>
       </div>
-    </section>
-
-    <section class="showcase" id="screens">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">APP SCREENS</p><h2>Make studying a little more fun</h2></div>
-        <div class="shots">
-          <img src="../assets/en/v1017-en-01-reaction.jpg" alt="Your character reacts with expressions and lines when you answer correctly" loading="lazy">
-          <img src="../assets/en/v1013-en-02-ai.jpg" alt="Making questions with a generative AI such as ChatGPT and importing them" loading="lazy">
-          <img src="../assets/en/v1013-en-03-review.jpg" alt="Reviewing the questions you missed" loading="lazy">
-          <img src="../assets/en/v1013-en-04-character.jpg" alt="Making your own study character from a favorite image" loading="lazy">
-          <img src="../assets/en/v1013-en-05-widget.jpg" alt="A Home Screen widget showing your character" loading="lazy">
-          <img src="../assets/en/v1013-en-06-looks.jpg" alt="Home screens with your own colors and background" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="local-data"><div class="shell local-card"><div><p class="eyebrow">ON YOUR DEVICE</p><h2>No account.<br>Works offline.</h2></div><p>There is no sign-up or login. Your decks, study records, and character images are stored on your iPhone and are never sent to our servers. Keep studying even without a connection. When you make questions with AI, the app never connects to an AI service. Daily automatic backups go to your own iCloud Drive, and you can turn them off in Settings.</p></div></section>
-
-    <section id="support"><div class="shell support-card"><p class="eyebrow">SUPPORT</p><h2>Contact</h2><p>Questions and issue reports are welcome by email.</p><div class="actions"><a class="button secondary" href="mailto:charaben.support@gmail.com">charaben.support@gmail.com</a></div></div></section>
-
-    <section class="policy" id="privacy">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">PRIVACY POLICY</p><h2>Privacy Policy</h2><p>Last updated: November 24, 2026 · This translation is provided for reference; the Japanese version is the original policy.</p></div>
+      <div>
         <details><summary>1. Information Stored on Your Device</summary><div class="content"><p>CharaBen stores question sets, questions and answers, learning records, review status, folder, archive and pin settings, character settings, names, images, expression images, audio, display and notification settings, onboarding status, and information needed for backup and restore locally on your device.</p><p>This information is used for learning, display, review, backup, and restore features. It is not collected by or sent to servers operated by the Developer. CharaBen does not require account registration or use its own analytics SDK. On devices where iCloud Drive is available, CharaBen automatically saves a backup file to your own iCloud Drive once a day (you can turn this off in Settings). You can also export a backup file manually and choose external storage such as iCloud Drive as its destination. In these cases, the storage provider’s policy applies.</p></div></details>
         <details><summary>2. Advertising and In-App Purchases</summary><div class="content"><p>CharaBen displays banner ads through Google LLC’s Google Mobile Ads SDK (AdMob) to support operating costs. Advertising providers may use IP address and approximate location, device or SDK identifiers, technical information, ad interaction information, and diagnostic and performance information for ad delivery, fraud prevention, measurement, and quality improvement.</p><p>At launch, CharaBen does not request App Tracking Transparency permission and does not track users for IDFA-based tracking advertising. See the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a> and <a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDK data disclosure</a> for details.</p><p>An optional non-consumable in-app purchase permanently removes ads. Apple processes purchases and restores; the Developer does not receive payment card information.</p></div></details>
         <details><summary>3. Notifications</summary><div class="content"><p>If you enable study reminders, CharaBen uses local notifications on your device. Notification content and settings are not sent to the Developer’s servers.</p></div></details>
@@ -91,6 +92,10 @@
       </div>
     </section>
   </main>
-  <footer><div class="shell footer-row"><span>© 2026 CharaBen</span><a href="#privacy">Privacy Policy</a></div></footer>
+  <footer class="wrap">
+    <span>© 2026 CharaBen</span>
+    <a href="#privacy">Privacy Policy</a>
+    <a href="#top">Back to top</a>
+  </footer>
 </body>
 </html>

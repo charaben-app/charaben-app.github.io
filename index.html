@@ -3,13 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="キャラ勉は、好きなキャラが解くたびに反応する問題集アプリです。好きなキャラや推しの画像で自分だけの学習キャラを作り、資格試験や検定の勉強をくり返して覚えられます。アカウント登録なしで、オフラインでも勉強できます。">
-  <meta property="og:title" content="暗記・問題集 - キャラ勉｜好きなキャラ・推しの画像で暗記">
-  <meta property="og:description" content="好きなキャラが解くたびに応えてくれる暗記アプリ。資格試験や検定の勉強をくり返して覚えられます。アカウント登録なしで、オフラインでも勉強できます。">
+  <meta name="theme-color" content="#0c1120">
+  <title>資格試験の暗記カード・問題集 - キャラ勉</title>
+  <meta name="description" content="好きなキャラと一緒に資格試験の勉強ができるiPhoneアプリです。暗記カードや2〜6択の選択問題を作り、間違えた問題を復習できます。">
+  <meta property="og:title" content="資格試験の暗記カード・問題集 - キャラ勉">
+  <meta property="og:description" content="好きなキャラと一緒に資格試験の勉強ができるiPhoneアプリです。暗記カードや2〜6択の選択問題を作り、間違えた問題を復習できます。">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://charaben-app.github.io/assets/v1017-ja-01-reaction.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-  <title>暗記・問題集 - キャラ勉｜好きなキャラ・推しの画像で暗記</title>
+  <meta property="og:image" content="https://charaben-app.github.io/characters/macy/macy-promo-preview.jpg">
+  <meta name="twitter:card" content="summary">
   <script>
     (() => {
       const params = new URLSearchParams(window.location.search);
@@ -23,85 +24,84 @@
       }
     })();
   </script>
-  <link rel="icon" href="assets/app-icon.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="assets/app-icon.png?v=adjust-a">
+  <link rel="stylesheet" href="renewal.css">
 </head>
-<body>
+<body id="top">
   <main class="business-card-redirect" aria-labelledby="business-card-title">
     <div class="business-card-panel">
-      <img src="assets/app-icon.png" alt="キャラ勉" width="88" height="88">
-      <p class="eyebrow">CHARACTER × STUDY</p>
+      <img src="assets/app-icon.png?v=adjust-a" alt="キャラ勉" width="88" height="88">
       <h1 id="business-card-title">App Storeを開いています…</h1>
       <p>自動で開かない場合は、下のボタンをタップしてください。</p>
-      <a class="button" href="https://apps.apple.com/app/apple-store/id6791627723?pt=129180515&amp;ct=business_card_vol6&amp;mt=8">App Storeで見る</a>
+      <a class="store" href="https://apps.apple.com/app/apple-store/id6791627723?pt=129180515&amp;ct=business_card_vol6&amp;mt=8">App Storeで見る</a>
     </div>
   </main>
   <a class="skip" href="#main">本文へ移動</a>
-  <header class="site-header">
-    <nav class="nav shell" aria-label="メインナビゲーション">
-      <a class="brand" href="#top"><img src="assets/app-icon.png" alt=""><span>キャラ勉</span></a>
-      <div class="nav-links"><a href="#features">特徴</a><a href="#looks">表示・演出</a><a href="#screens">画面</a><a href="#support">サポート</a><div class="lang" aria-label="言語選択"><a href="./" aria-current="page">JA</a><a href="en/" lang="en">EN</a></div></div>
+  <header class="wrap">
+    <a class="brand" href="#top"><img src="assets/app-icon.png?v=adjust-a" alt="" width="38" height="38">キャラ勉</a>
+    <nav aria-label="メインメニュー">
+      <a href="#features">できること</a>
+      <a href="#support">サポート</a>
+      <a href="#privacy">プライバシー</a>
+      <a href="en/" lang="en" aria-label="English">EN</a>
     </nav>
   </header>
-  <main id="main">
-    <section class="hero shell" id="top">
-      <div class="hero-copy">
-        <p class="eyebrow">iPhone STUDY APP</p>
-        <h1><span class="keep-line">好きなキャラ・推しが</span><br>解くたび反応</h1>
-        <p class="lead">好きなキャラが解くたびに応えてくれる暗記アプリです。好きなキャラや推しの画像で自分だけの学習キャラを作り、資格試験や検定の勉強をそのキャラと一緒にくり返して覚えられます。</p>
-        <p class="lead lead-sub">アカウント登録なし。オフラインでも勉強できます。</p>
-        <div class="actions"><a class="button" href="https://apps.apple.com/jp/app/id6791627723">App Storeでダウンロード</a></div>
-        <p class="availability">iPhone対応・基本無料・登録なし・オフラインOK</p>
+  <main class="wrap" id="main">
+    <section class="hero" aria-labelledby="headline">
+      <div class="copy">
+        <p class="name">資格試験の暗記カード・問題集 - キャラ勉</p>
+        <h1 id="headline">好きなキャラと、<br><span class="marked">資格の勉強<svg viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path fill="currentColor" d="M1 10Q145 -5 298 6Q302 9 296 10Q148 3 5 14Q-2 14 1 10Z"/></svg></span>を。</h1>
+        <p class="intro">自分で作った暗記カードや2〜6択の選択問題で、資格試験の勉強ができます。答えるたびに、キャラが表情とセリフで反応します。</p>
+        <a class="store" href="https://apps.apple.com/jp/app/id6791627723">App Storeでダウンロード
+          <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16 16 4M5 4h11v11"/></svg>
+        </a>
+        <p class="price">iPhone対応・基本無料・アカウント登録不要</p>
       </div>
-      <div class="hero-visual"><div class="phone"><img src="assets/v1017-ja-01-reaction.jpg" alt="正解するとキャラが表情とセリフで反応するキャラ勉の学習画面"></div></div>
+      <figure class="portrait" id="screens">
+        <img src="assets/macy.png" width="680" height="680" alt="ウインクする公式キャラのMacy">
+        <figcaption class="line">いくよー！ スタート！</figcaption>
+      </figure>
     </section>
-
-    <section class="features" id="features">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">FEATURES</p><h2>好きな画像が、学習の相棒になる</h2></div>
-        <div class="feature-grid">
-          <article class="feature"><span>01</span><h3>自分だけのキャラを作る</h3><p>画像を選んで名前をつければ学習キャラのできあがり。画像は位置や大きさを調整でき、透過画像や動くGIF画像にも対応しています。セリフは話し方のプリセットから選ぶことも、自分で書くこともできます。キャラに呼んでほしい「自分の呼び方」は、設定でまとめて決められます。</p></article>
-          <article class="feature"><span>02</span><h3>くり返して覚える</h3><p>4択問題と暗記カードで、覚えたいことを何度でも解き直せます。間違えた問題は問題集ごとに復習できるので、苦手を減らしながら進められます。キャラは正解したときも間違えたときも、表情とセリフで応えてくれます。</p></article>
-          <article class="feature"><span>03</span><h3>AIで作る、キャラ勉で覚える</h3><p>アプリが用意するプロンプトをChatGPTなどに貼るだけで、試験範囲の問題やキャラのセリフをまとめて作れます。できたJSONファイルは、ファイルアプリなどからそのままキャラ勉で開いて取り込めます。アプリからAIサービスに直接つなぐことはありません。</p></article>
-        </div>
+    <section class="section split" id="features">
+      <h2>キャラ勉でできること</h2>
+      <ul class="features">
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M9 5h14a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-9l-6 4v-4a5 5 0 0 1-4-5v-9a5 5 0 0 1 5-5Z"/><path d="M11 14l3.5 3.5L21 11"/></svg>
+          <div>
+            <h3>好きな画像でキャラを作る</h3>
+            <p>画像を選んで名前をつけたら、正解したときや間違えたときの表情とセリフを設定できます。</p>
+            <a class="macy" href="characters/macy/">公式キャラ「Macy」をダウンロード</a>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="10" width="24" height="16" rx="3"/><path d="M8 6h16M10 16h12m-12 4h7"/></svg>
+          <div>
+            <h3>暗記カードと選択問題を作る</h3>
+            <p>暗記カードはタップで答えを確認し、「覚えた」なら右へ、「まだ」なら左へスワイプします。選択問題は2〜6択で、正解を複数設定することもできます。</p>
+          </div>
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6v7h7M5.5 12.5a11 11 0 1 1 1 9M16 10v6l4 3"/></svg>
+          <div>
+            <h3>間違えた問題を復習する</h3>
+            <p>間違えた問題は10分後に復習の対象になります。正解が続くと、次の復習までの間隔が1日、3日、7日、14日と延びます。</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+    <section class="section split" id="support">
+      <h2>サポート</h2>
+      <div>
+        <p>使い方のご質問や不具合のご連絡は、メールで受け付けています。不具合の場合は、お使いの機種とiOSのバージョン、どの画面で何が起きたかをお知らせください。</p>
+        <a class="mail" href="mailto:charaben.support@gmail.com">charaben.support@gmail.com</a>
       </div>
     </section>
-
-    <section class="looks" id="looks">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">DISPLAY &amp; EFFECTS</p><h2>画面と演出を自分好みに</h2><p>配色、ネオン、表示モード、背景、演出は、それぞれ自由に組み合わせられます。</p></div>
-        <div class="look-grid">
-          <article class="look look-palette"><h3>配色</h3><p>キャラの画像から差し色を作る「キャラの色」のほか、決まった配色も選べます。</p></article>
-          <article class="look look-neon"><h3>ネオン</h3><p>オンにすると、コンボ表示や画面の縁がネオンで光ります。オフにすれば落ち着いた画面に。</p></article>
-          <article class="look look-mode"><h3>表示モード</h3><p>端末の設定に合わせるか、ライト・ダークに固定できます。</p></article>
-          <article class="look look-background"><h3>背景</h3><p>標準の背景か、お気に入りの写真を選べます。写真は位置を調整したり、淡くして文字を読みやすくしたりできます。</p></article>
-        </div>
-        <article class="effects-card"><div><p class="eyebrow">EFFECTS</p><h3>正解したときの演出を選べる</h3></div><div class="effects-list"><p><strong>ドパ</strong>正解するたびにコンボと紙吹雪が出て、連続正解が続くほど派手になります。キャラは弾むように大きく反応し、連続正解が伸びると画面の横から飛び込んできます。</p><p><strong>チル</strong>正解するとやさしい波紋が広がり、キャラは落ち着いて反応します。コンボは出さず、まちがえても赤で強調しません。</p><p><strong>なし</strong>追加の演出を出さず、いつもどおりの画面で解きます。</p></div></article>
-        <div class="more-features" aria-label="その他の機能"><span>復習・苦手問題</span><span>学習記録</span><span>結果をシェアできる画像</span><span>フォルダ・ピン留め・アーカイブ</span><span>ホーム画面ウィジェット(小・中・大)</span><span>iCloud Driveへの自動バックアップ</span><span>バックアップの書き出し・復元</span><span>日本語・英語</span></div>
+    <section class="section split" id="privacy">
+      <div>
+        <h2>プライバシーポリシー</h2>
+        <p class="updated">最終更新日：2026年11月24日</p>
       </div>
-    </section>
-
-    <section class="showcase" id="screens">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">APP SCREENS</p><h2>学習を、少し楽しく</h2></div>
-        <div class="shots">
-          <img src="assets/v1017-ja-01-reaction.jpg" alt="正解するとキャラが表情とセリフで反応する学習画面" loading="lazy">
-          <img src="assets/v1013-ja-02-ai.jpg" alt="ChatGPTなどの生成AIで問題を作って取り込む流れ" loading="lazy">
-          <img src="assets/v1013-ja-03-review.jpg" alt="間違えた問題をくり返し解く復習画面" loading="lazy">
-          <img src="assets/v1013-ja-04-character.jpg" alt="好きな画像で自分だけの学習キャラを作る画面" loading="lazy">
-          <img src="assets/v1013-ja-05-widget.jpg" alt="キャラを表示できるホーム画面ウィジェット" loading="lazy">
-          <img src="assets/v1013-ja-06-looks.jpg" alt="配色や背景を自分好みに変えたホーム画面" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="local-data"><div class="shell local-card"><div><p class="eyebrow">ON YOUR DEVICE</p><h2>登録なしで<br>オフラインでも<br>使える</h2></div><p>アカウント登録もログインもいりません。問題集・学習記録・キャラの画像はあなたのiPhoneの中に保存され、開発者のサーバーに送られることはありません。電波のない場所でもそのまま勉強を続けられます。AIで問題を作るときも、アプリからAIサービスにはつながりません。毎日の自動バックアップは、あなた自身のiCloud Driveに保存されます(設定でオフにできます)。</p></div></section>
-
-    <section id="support"><div class="shell support-card"><p class="eyebrow">SUPPORT</p><h2>お問い合わせ</h2><p>不具合やご質問はメールで受け付けています。</p><div class="actions"><a class="button secondary" href="mailto:charaben.support@gmail.com">charaben.support@gmail.com</a></div></div></section>
-
-    <section class="policy" id="privacy">
-      <div class="shell">
-        <div class="section-head"><p class="eyebrow">PRIVACY POLICY</p><h2>プライバシーポリシー</h2><p>最終更新日：2026年11月24日</p></div>
+      <div>
         <details><summary>1. 端末内に保存する情報</summary><div class="content"><p>本アプリは、問題集、問題と解答、学習記録、復習状態、フォルダ・アーカイブ・ピン留めの設定、キャラクター設定、名前、表示用画像・表情画像・音声、表示・通知設定、オンボーディングの完了状態、バックアップに必要な情報を端末内に保存します。</p><p>これらは学習、表示、復習、バックアップおよび復元のために利用し、開発者が運用するサーバーへ送信・収集しません。アカウント登録や独自のアクセス解析SDKは使用しません。iCloud Driveが使える端末では、1日1回、バックアップファイルを利用者自身のiCloud Driveへ自動で保存します(設定でオフにできます)。利用者が手動でバックアップファイルを書き出し、iCloud Driveなどの外部ストレージを保存先に選ぶこともできます。これらの場合、保存先サービスのポリシーが適用されます。</p></div></details>
         <details><summary>2. 広告配信とアプリ内購入</summary><div class="content"><p>運営費用のため、Google LLCのGoogle Mobile Ads SDK(AdMob)によるバナー広告を表示します。広告事業者は、IPアドレスと大まかな地域、端末・SDK識別子、技術情報、広告の表示・操作情報、診断・パフォーマンス情報を広告配信、不正防止、計測、品質改善等に利用する場合があります。</p><p>公開初期はATTの許可を求めず、IDFAによる追跡型広告を目的として利用者を追跡しない方針です。詳細は<a href="https://policies.google.com/privacy?hl=ja">Googleプライバシーポリシー</a>と<a href="https://developers.google.com/admob/ios/privacy/data-disclosure">Google Mobile Ads SDKのデータ開示</a>をご確認ください。</p><p>広告を恒久的に非表示にする非消耗型アプリ内購入も提供します。決済はAppleが処理し、開発者はカード情報を受け取りません。</p></div></details>
         <details><summary>3. 通知</summary><div class="content"><p>学習リマインドを有効にした場合、端末上のローカル通知を使用します。通知内容と設定を開発者のサーバーへ送信しません。</p></div></details>
@@ -113,6 +113,10 @@
       </div>
     </section>
   </main>
-  <footer><div class="shell footer-row"><span>© 2026 キャラ勉</span><a href="#privacy">プライバシーポリシー</a></div></footer>
+  <footer class="wrap">
+    <span>© 2026 キャラ勉</span>
+    <a href="#privacy">プライバシーポリシー</a>
+    <a href="#top">ページ上部へ</a>
+  </footer>
 </body>
 </html>

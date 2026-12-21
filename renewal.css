@@ -65,7 +65,7 @@ h1 { font-size: clamp(2.25rem, 4.65vw, 3.65rem); letter-spacing: -.04em; line-he
 .portrait {
   position: relative;
   justify-self: center;
-  width: min(100%, 470px);
+  width: 100%;
   background: radial-gradient(ellipse closest-side, #47254f, transparent 100%);
 }
 .portrait img { width: 100%; height: auto; }
@@ -135,12 +135,12 @@ nav { flex-wrap: wrap; }
   nav { gap: 14px; }
   nav a, footer a { font-size: .8125rem; }
   nav a:first-child { display: none; }
-  .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 34px; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 24px; padding-top: 34px; }
   .copy { padding: 0; }
   .name { font-size: clamp(.75rem, 3.5vw, .875rem); margin-bottom: 12px; }
   h1 { font-size: clamp(2rem, 9.8vw, 2.8rem); }
   .intro { margin-block: 16px 23px; max-width: 26em; }
-  .portrait { width: min(100%, 335px); }
+  .portrait { width: min(96vw, 520px); }
   .line { font-size: .94rem; padding: .48em 1.05em; }
   .features li { grid-template-columns: 26px 1fr; gap: 12px; }
   .features li + li { margin-top: 22px; padding-top: 22px; }
